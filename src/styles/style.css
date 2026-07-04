@@ -1,1 +1,12 @@
 @import url("./global.css");
+
+header {
+    background-color: var(--color-blue);
+    color: var(--color-black);
+    font-family: var(--font-primary-2);
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: end;
+    padding: 7px 35px;
+}
