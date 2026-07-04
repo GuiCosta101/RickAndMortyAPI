@@ -73,3 +73,51 @@ main {
     border: 1px solid var(--color-blue);
 
 }
+
+section {
+    background-color: var(--color-black-2);
+    padding: 60px 0;
+}
+
+section h2{
+    color: var(--color-white);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-h1);
+    text-align: center;
+}
+
+section h2 span {
+    color: var(--color-blue);
+    font-weight: var(--font-size-button);
+}
+
+.card-personagens{
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background-color: var(--color-black-3);
+    width: 293px;
+    padding: 30px 20px;
+    color: var(--color-white);
+    font-family: var(--font-primary);
+}
+
+footer{
+    background-color: var(--color-black);
+    text-align: center;
+    padding: 60px 0;
+}
+
+footer p{
+    color: var(--color-white);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-button);
+}
+
+footer p span{
+    color: var(--color-blue);
+}
