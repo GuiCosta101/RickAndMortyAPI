@@ -6,12 +6,6 @@
     box-sizing: border-box; /* Respeitar a largura e altura */
 }
 
-/*--- IMPORTAÇÃO DE FONTE LOCAL ---*/
-@font-face {
-  font-family: "RickAndMorty"; /* Nome que será utilizado no CSS */
-  src: url("../assets/fonts/get_schwifty.ttf") format("truetype"); /* Caminho da fonte */
-}
-
 /* --- VARIÁVEIS CSS --- */
 :root {
 
@@ -24,13 +18,13 @@
 
     /*--- FONTES ---*/
     /* SIZE */
-    --font-size-h1: 35px; /* Variável tamanho da fonte */
-    --font-size-h2: 30px; /* Variável tamanho da fonte */
-    --font-size-h3: 25px; /* Variável tamanho da fonte */
-    --font-size-h4: 18px; /* Variável tamanho da fonte */
-    --font-size-body: 16px; /* Variável tamanho da fonte */
-    --font-size-button: 16px; /* Variável tamanho da fonte */
-    --font-size-caption: 14px; /* Variável tamanho da fonte */
+    --font-size-h1: 40px; /* Variável tamanho da fonte */
+    --font-size-h2: 35px; /* Variável tamanho da fonte */
+    --font-size-h3: 30px; /* Variável tamanho da fonte */
+    --font-size-h4: 25px; /* Variável tamanho da fonte */
+    --font-size-body: 20px; /* Variável tamanho da fonte */
+    --font-size-button: 20px; /* Variável tamanho da fonte */
+    --font-size-caption: 16px; /* Variável tamanho da fonte */
 
     /* WEIGHT */
     --font-weight-h1: 600; /* Variável Espessura da Fonte */
@@ -42,6 +36,5 @@
     --font-weight-caption: 400; /* Variável Espessura da Fonte */
 
     /* FAMILY */
-    --font-primary: "RickAndMorty", sans-serif; /* Fonte personalizada do Rick and Morty */
-    --font-primary-2: "Poppins", sans-serif; /* Fonte secundária utilizada para textos */
+    --font-primary: "Poppins", sans-serif; /* Fonte secundária utilizada para textos */
 }
