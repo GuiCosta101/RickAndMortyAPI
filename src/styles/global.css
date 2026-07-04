@@ -1,0 +1,47 @@
+/*--- RESET do CSS ---*/
+* {
+    border: 0; /* Borda do elemento -> Zeramos */
+    margin: 0; /* Distância externa -> Zeramos */
+    padding: 0; /* Espaçamento interno -> Zeramos */
+    box-sizing: border-box; /* Respeitar a largura e altura */
+}
+
+/*--- IMPORTAÇÃO DE FONTE LOCAL ---*/
+@font-face {
+  font-family: "RickAndMorty"; /* Nome que será utilizado no CSS */
+  src: url("../assets/fonts/get_schwifty.ttf") format("truetype"); /* Caminho da fonte */
+}
+
+/* --- VARIÁVEIS CSS --- */
+:root {
+
+    /*--- CORES ---*/
+    --color-blue: #11B0C8; /* Variável de Cor */
+    --color-white: #FFFFFF; /* Variável de Cor */
+    --color-black: #000000; /* Variável de Cor */
+    --color-black-2: #1A1A1A; /* Variável de Cor */
+    --color-black-3: #0F0F0F; /* Variável de Cor */
+
+    /*--- FONTES ---*/
+    /* SIZE */
+    --font-size-h1: 35px; /* Variável tamanho da fonte */
+    --font-size-h2: 30px; /* Variável tamanho da fonte */
+    --font-size-h3: 25px; /* Variável tamanho da fonte */
+    --font-size-h4: 18px; /* Variável tamanho da fonte */
+    --font-size-body: 16px; /* Variável tamanho da fonte */
+    --font-size-button: 16px; /* Variável tamanho da fonte */
+    --font-size-caption: 14px; /* Variável tamanho da fonte */
+
+    /* WEIGHT */
+    --font-weight-h1: 600; /* Variável Espessura da Fonte */
+    --font-weight-h2: 600; /* Variável Espessura da Fonte */
+    --font-weight-h3: 600; /* Variável Espessura da Fonte */
+    --font-weight-h4: 500; /* Variável Espessura da Fonte */
+    --font-weight-body: 400; /* Variável Espessura da Fonte */
+    --font-weight-button: 700; /* Variável Espessura da Fonte */
+    --font-weight-caption: 400; /* Variável Espessura da Fonte */
+
+    /* FAMILY */
+    --font-primary: "RickAndMorty", sans-serif; /* Fonte personalizada do Rick and Morty */
+    --font-primary-2: "Poppins", sans-serif; /* Fonte secundária utilizada para textos */
+}
