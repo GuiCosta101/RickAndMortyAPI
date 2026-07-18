@@ -66,17 +66,27 @@ header nav a {
     font-size: var(--font-size-button);
     font-weight: var(--font-weight-button);
     text-decoration: none;
+    transition: .3s;
 }
 
 .btn-primary{
     background-color: var(--color-blue);
     color: var(--color-white);
 }
+
+.btn-primary:hover{
+    background:#0b8fa1;
+}
    
 .btn-secondary{
     background-color: var(--color-black);
     color: var(--color-blue);
     border: 1px solid var(--color-blue);
+}
+
+.btn-secondary:hover{
+    background:#11B0C8;
+    color:#fff;
 }
 
 .section-personagens {
@@ -108,22 +118,31 @@ header nav a {
     gap: 35px;
 }
 
-.card-personagens{
+.card{
     display: flex;
     flex-direction: column;
     gap: 11px;
+    width: 293px;
     padding: 30px 20px;
     border-radius: 20px;
     background-color: var(--color-black-3);
 }
 
-.card-personagens h3 {
+.card h3 {
     text-align: center;
     font-family: var(--font-primary);
     font-size: var(--font-size-h3);
     font-weight: var(--font-weight-h3);
     color: var(--color-white);
 }
+
+.card-image img{
+    display: flex;
+    align-items: center;
+    border-radius: 50px;
+    width: 253px;
+}
+
 
 .details-container {
     display: flex;
