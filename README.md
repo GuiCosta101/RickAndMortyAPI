@@ -62,7 +62,7 @@ A aplicação possui:
 - Cards contendo as informações dos personagens.
 - Rodapé com identificação do desenvolvedor.
 
-![Web1](https://github.com/GuiCosta101/RickAndMortyAPI/blob/main/thumb.png)
+![Web1](https://github.com/GuiCosta101/RickAndMortyAPI/blob/main/src/assets/images/thumb.png)
 ---
 
 ## 🚀 Como executar o projeto
